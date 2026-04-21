@@ -1,0 +1,25 @@
+{
+  "features": [
+    "avg_temperature",
+    "rainfall_mm",
+    "drought_index",
+    "flood_frequency",
+    "population_density",
+    "agriculture_dependency",
+    "temp_lag_1",
+    "rainfall_rolling_3"
+  ],
+  "target": "migration_intensity",
+  "metrics": {
+    "random_forest": {
+      "rmse": 108.5444,
+      "accuracy": 0.6,
+      "model_path": "C:\\Users\\bibha\\OneDrive\\Desktop\\Project\\ml-model\\artifacts\\random_forest.joblib"
+    },
+    "gradient_boosting": {
+      "rmse": 105.4259,
+      "accuracy": 0.6,
+      "model_path": "C:\\Users\\bibha\\OneDrive\\Desktop\\Project\\ml-model\\artifacts\\gradient_boosting.joblib"
+    }
+  }
+}
